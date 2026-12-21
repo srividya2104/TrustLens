@@ -1,0 +1,16 @@
+# Environment files & local run scripts with secrets
+.env
+*.env.local
+backend/run.ps1
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Build outputs
+backend/target/
+frontend/node_modules/
+frontend/dist/

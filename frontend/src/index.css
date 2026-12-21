@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F8F7FC;
+  }
+
+  body {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+      Roboto, sans-serif;
+    background-color: #d5cdf6;
+    color: #1F1D2E;
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .tl-card {
+    @apply bg-[#E3D9F4] border border-[#D5C7EE] rounded-2xl shadow-sm shadow-[#190B40]/5 transition-all duration-200 hover:-translate-y-1 hover:shadow-lg hover:shadow-[#190B40]/10 hover:border-[#9B8AD4];
+  }
+
+  .tl-panel {
+    @apply bg-[#E3D9F4] border border-[#D5C7EE] rounded-2xl shadow-sm shadow-[#190B40]/5 transition-all duration-200 hover:border-[#9B8AD4];
+  }
+
+  .tl-input {
+    @apply bg-[#F1ECF9] border border-[#D5C7EE] text-[#1F1D2E] placeholder:text-[#7B7496] rounded-xl text-sm transition-all duration-200 hover:border-[#9B8AD4] focus:outline-none focus:bg-[#F8F7FC] focus:ring-2 focus:ring-[#9B8AD4]/40 focus:border-[#9B8AD4] disabled:opacity-60;
+  }
+
+  .tl-btn-primary {
+    @apply bg-[#6B82B8] hover:bg-[#5A70A6] text-[#F8F7FC] font-semibold rounded-xl shadow-md shadow-[#190B40]/15 hover:shadow-lg hover:shadow-[#190B40]/20 active:scale-[0.98] transition-all duration-200 disabled:opacity-55 disabled:pointer-events-none;
+  }
+}
